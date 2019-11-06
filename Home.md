@@ -4,3 +4,4 @@ Here we let you know how to use xxzchain[https://github.com/JungHoonJung/xxzchai
 
 ## Installation
  ---
+$a^2$
