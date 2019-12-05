@@ -9,6 +9,7 @@
 1. Download this git to your folder.
 
 `git clone https://github.com/junghoonjung/xxzchain.git <your-path>`
+
 `git fetch && update`
 
 2. Install with `setup.py`
