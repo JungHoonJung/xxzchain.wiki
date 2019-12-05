@@ -1,31 +1,24 @@
-# Welcome to the xxzchain wiki!
-
-Here we let you know how to use xxzchain module.
+# Welcome to the xxzchain
 
 ## XXZChain
- This module provides exact diagonalization of Hamiltonian of xxz-spin chain system(i.e. hurburd model, lattice fermion, hardcore boson).  
- If we set each site of lattice for identifying, then each site has only two state(1 or 0, up or down, etc.). So that we can rewrite an arbitrary state of spin-basis as binary.  
- With this idea, System has 2^L Hilbert space dimensionality. 
+ This module provides exact diagonalization of Hamiltonian of the xxz-spin chain system(i.e. Hubbard model, lattice fermion, hardcore boson).  
+ If you set each site of lattice for identifying, then each site has only two states (1 or 0, up or down, etc.). So that we can rewrite an arbitrary state of spin-basis as binary. With this idea, the System has 2^L Hilbert space dimensionality. With interest in some specific regime, the Hilbert space dimensionality will decrease.
 
 
 ## Installation
-For now, there is one way to use our module, only import module on same folder.
+1. Download this git to your folder.
 
-We will provide ```setup.py```. So, please take a breath a moment.  
+`git clone https://github.com/junghoonjung/xxzchain.git <your-path>`
+`git fetch && update`
 
- ---
-  
-  
-## Tutorial
- You can learn the usage of this module step by step on this page.  
+2. Install with `setup.py`
 
- ---
-  
-  
-
-
-## Reference
- If you need a full reference of this module, please see this page.  
+`python setup.py install`
 
  ---
+  
+  
+## Documentaion
+
+ For more, please visit our [Documentation](https://xxzchain.readthedocs.io/)
 
