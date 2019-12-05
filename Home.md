@@ -1,4 +1,4 @@
-# Welcome to the xxzchain
+# Welcome to xxzchain package git!
 
 ## XXZChain
  This module provides exact diagonalization of Hamiltonian of the xxz-spin chain system(i.e. Hubbard model, lattice fermion, hardcore boson).  
@@ -21,4 +21,3 @@
 ## Documentaion
 
  For more, please visit our [Documentation](https://xxzchain.readthedocs.io/)
-
